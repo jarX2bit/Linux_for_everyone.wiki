@@ -1,7 +1,85 @@
-Perintah Dasar Linux# 
-
-![linux gemoy](data:image/jpeg;base64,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)
+<h2 class="blog-post-title mb-1">26 Perintah Dasar Linux</h2>
 
 <h3>cd (change directory)</h3>
 <p>Cd atau change directory digunakan untuk berpindah dari folder satu ke folder lain dalam terminal atau shell di linux.</p>
-![](/home/xcver/Downloads/webtest/PAW/img/code_img)
+
+<h3>pwd (print woring directory)</h3>
+<p>Commnad pwd digunakan untuk melihat directory kamu berada di sini.</p>
+
+<h3>ls (list)</h3>
+<p>ls adalah perintah untuk melihat direktori di Linux. Perintah ini digunakan untuk melihat atau menampilkan/menampilkan daftar isi direktori/folder di Linux. Jika kamu mengetik secara langsung, isi folder tempat kamu berada saat ini akan ditampilkan. kamu juga dapat menggunakannya untuk melihat isi folder lain dengan menambahkan folder tersebut setelah perintah ls. Misalnya, kamu dapat melihat isi direktori /etc/ dengan perintah ls /etc.
+</p>
+
+<h3>touch</h3>
+<p>Touch merupakan perintah termudah untuk membuat file kosong dan bisa digunakan juga untuk merubah timestamp. Untuk membuat sebuh file kosong cukup kamu ketikkan touch namafile1 kamu juga bisa membuat banyak file kosong sekaligus dengan mengetikan nama file lebih dari satu dipisahkan dengan spasi. Contoh: touch namafile1 namafile2 namafile3.</p>
+
+<h3>mkdir</h3>
+<p>Perintah ini digunakan untuk membuat direktori kosong. Cukup mengetik direktori mkdir akan membuat direktori tempat kamu berada. Jika kamu ingin membuat folder di tempat lain tanpa membuka folder ini, kamu dapat menggunakan perintah mkdir /path/folder.</p>
+
+<h3>cp (copy)</h3>
+<p>Digunakan untuk menyalin dan menempel file dan folder dan cukup mudah digunakan. Cukup ketik cp /path/file/origin /path/file/destination.</p>
+
+<h3>mv (move)</h3>
+<p>Untuk memindahkan dan mengganti nama file atau folder mv /path/origin /path/destination Jika tujuan sama dengan asal, cara ini bisa digunakan untuk mengganti nama file dan folder di Linux.</p>
+
+<h3>rm (remove)</h3>
+<p>Perintah rm di Linux dapat digunakan untuk menghapus file atau direktori apa pun, dan menambahkan opsi -rf akan menghapus seluruh direktori dan isinya. Contoh: kamu menghapus folder yang juga berisi folder dan file, jadi kamu harus menggunakan opsi -rf, mis. Misalnya. rm -rf direktori saya.</p>
+
+<h3>rmdir (remove directory)</h3>
+<p>Perintah rmdir hanya dapat digunakan untuk menghapus direktori/folder kosong. Jika kamu ingin menghapus folder yang memuatnya, kamu dapat menggunakan perintah rm -rf foldername.</p>
+ 
+<h3>du (disk usage)</h3>
+<p>Dua perintah digunakan untuk menampilkan ruang yang digunakan oleh file atau folder. Misalnya, kamu dapat menemukan ukuran file dan folder di direktori /var/www/html dengan perintah du -sch /var/www/html/*.</p>
+
+<h3>cat</h3>
+<p>cat (kependekan dari dri concatenate) adalah salah satu perintah dasar yang paling banyak digunakan dalam sistem operasi Linux. Perintah ini menampilkan isi file atau isinya ke stkamurd output (sdout). Jalankan perintah ini dengan mengetikkan cat diikuti dengan nama dan ekstensinya. Sebagai contoh: berkas kucing. txt.</p>
+
+<h3>find</h3>
+<p>Seperti perintah loc, perintah find dapat digunakan untuk mencari file dan folder. Bedanya, perintah Find More ditujukan untuk mencari file di direktori yang ditentukan. Misalnya, perintah find /home/ -name notes.txt mencari direktori home dan subdirektorinya untuk file bernama notes.txt. Berikut adalah beberapa variasi yang bekerja dengan baik dengan pencarian: penemuan – Beri nama notes.txt untuk mencari file di direktori saat ini. / -type d -nama notes.txt untuk mencari folder.</p>
+    
+<h3>grep</h3>
+<p>Perintah dasar Linux lainnya yang sangat berguna untuk melakukan tugas sehari-hari adalah grep. kamu dapat menggunakan perintah ini untuk mencari file tertentu di seluruh teks. Misalnya, ketik grep blue notepad.txt untuk mencari kata blue di file Notepad. Baris dengan kata yang kamu cari ditampilkan sepenuhnya.</p>
+            
+<h3>sudo</h3>
+<p>sudo merupakan singkatan dari “SuperUser Do” dan berfungsi untuk menjalankan task yang memerlukan izin (permission) administrative atau root. Namun, kami tidak menyarankan penggunaan command sudo untuk task harian karena bisa terjadi error kapan saja bila kamu melakukan kesalahan.</p>
+
+<h3>df</h3>
+<p>Gunakan perintah df untuk mendapatkan laporan tentang penggunaan ruang disk sistem. Laporan yang diberikan dalam format persentase dan kilobit. Untuk melihat laporan dalam megabita, ketik df -m.</p>
+        
+<h3>head</h3>
+<p>Perintah utama digunakan untuk menampilkan baris pertama dari semua file teks. Secara default, perintah ini menampilkan sepuluh baris pertama. Namun, jumlah baris dapat diubah sesuka hati. Misalnya, jika kamu hanya ingin menampilkan lima baris pertama, masukkan head -n 5 filename.ext</p>
+
+<h3>tail</h3>
+<p>Perintah tail memiliki fungsi yang sama dengan perintah head. Hanya saja, alih-alih baris pertama, perintah tail akan menampilkan sepuluh baris terakhir dari suatu file. Misalnya, tail -n filename.ext.</p>
+        
+<h3>diff</h3>
+<p>diff adalah perintah dasar Linux yang membandingkan konten atau isi dua file berdasarkan baris demi baris. Setelah menganalisis file, perintah ini akan menghasilkan output berupa line atau baris yang tidak cocok. Programmer sering menggunakan command ini ketika mereka perlu membuat perubahan program, alih-alih menulis kembali semua kode source. Format paling sederhana dari command dasar Linux ini adalah diff file1.ext file2.ext.</p>
+
+<h3>tar</h3>
+<p>tar adalah perintah Linux yang paling umum digunakan untuk mengarsipkan banyak file dalam tarball - format file Linux yang mirip dengan zip, di mana fitur kompresi bersifat opsional. Perintah dasar dari sistem operasi Linux ini cukup kompleks dan memiliki daftar operasi yang panjang seperti menambahkan file baru ke arsip yang sudah ada, membuat daftar isi arsip, mengekstrak isi arsip dan banyak lagi. Informasi lebih lanjut tentang fungsi lain dapat ditemukan di sini dalam contoh sederhana.</p>
+    
+<h3>chmod</h3>
+<p>chmod adalah perintah dasar Linux lainnya yang digunakan untuk membaca, menulis, dan menjalankan permission (izin) file dan direktori. Karena perintah ini cukup sulit, maka untuk menjalankannya, silakan baca tutorial lengkap ini terlebih dulu.</p>
+
+<h3>chown</h3>
+<p>Di sistem operasi Linux, semua file milik pengguna tertentu. Perintah Linux dasar, chown memungkinkan kamu mengubah kepemilikan file atau mentransfernya ke nama pengguna tertentu atau yang ditentukan. Misalnya, chown linuxuser2 file.ext menetapkan linuxer2 sebagai pemilik file.ext.</p>
+
+<h3>jobs</h3>
+<p>Perintah jobs akan menampilkan semua jobs saat ini beserta dengan statusnya. Pada dasarnya job merupakan proses yang dimulai oleh shell.</p>
+
+<h3>kiil</h3>
+<p>Jika tidak ada program yang merespons, kamu dapat mematikannya secara manual menggunakan perintah Linux kill. Perintah ini mengirimkan beberapa sinyal ke aplikasi bermasalah dan memberi tahu aplikasi untuk berhenti sendiri atau mati. Total ada 64 sinyal yang tersedia, namun umumnya hanya dua sinyal yang digunakan, yaitu: SIGTERM (15) - memberi tahu program untuk berhenti dan memberinya waktu untuk menyimpan semua kemajuan. Jika tidak ada sinyal khusus yang ditentukan saat perintah kill dikeluarkan, sinyal tersebut akan digunakan. SIGKILL(9) - memaksa program untuk segera berhenti. Progres yang belum disimpan akan hilang. Selain sinyal, kamu juga perlu mengetahui nomor identifikasi proses (PID) dari program yang ingin kamu hentikan. Jika kamu tidak mengetahui PID, kamu dapat menjalankan perintah ps ux. Setelah kamu mengetahui sinyal yang akan digunakan dan PID program, masukkan sintaks ini: matikan [opsi sinyal] PID.</p>
+   
+<h3>ping</h3>
+<p>Perintah ping memeriksa status koneksi ke server. Misalnya, jika kamu menambahkan ping google.com, perintah tersebut akan memeriksa apakah kamu terhubung ke Google atau tidak dan juga mengukur waktu respons.</p>
+
+<h3>wget</h3>
+<p>Perintah dasar Linux ini sangat berguna - kamu bahkan dapat menggunakan perintah wget untuk mengunduh file dari Internet. Yang harus kamu lakukan adalah mengetik wget diikuti dengan tautan unduhan.</p>
+
+<h3>uname</h3>
+<p>uname, kependekan dari Unix-like name, adalah perintah dasar sistem operasi Linux yang mencetak informasi lengkap tentang sistem Linux, mis. B. Nama komputer, sistem operasi, kernel, dll.</p>
+
+<h3>top</h3>
+<p>Sebagai Terminal yang setara dengan Windows Task Manager, perintah di atas menampilkan daftar proses yang sedang berjalan dan berapa banyak ruang CPU yang digunakan setiap proses. Pemantauan penggunaan sumber daya sistem sangat dianjurkan, terutama ketika kamu perlu mengetahui proses mana yang perlu dimatikan karena terlalu banyak menggunakan sumber daya.</p>
+
+                                          
